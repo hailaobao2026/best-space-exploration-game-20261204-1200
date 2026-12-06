@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>ASTRAL SURVEYOR — a space exploration game</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #04060f; }
+  #game { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback { position: fixed; inset: 0; display: none; place-items: center; color: #cfe3ff;
+    font: 16px/1.6 system-ui, sans-serif; text-align: center; padding: 24px; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="fallback"><p>ASTRAL SURVEYOR needs JavaScript and a canvas-capable browser.<br>Open this page in desktop Chrome.</p></div>
+<script>document.getElementById('fallback').style.display = 'none';</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
